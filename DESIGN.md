@@ -1,0 +1,3 @@
+# Smart Android Emulator
+Windows 10 x64, Android 11 x86_64, 2 CPU cores, 4096 MB RAM, 720x1280.
+Light theme, white left Device Manager panel with Start Android, Install APK, Installed Apps, Shared Files and Settings. Center live Android display, right vertical toolbar for power, volume, rotation, screenshot, maximize and keyboard. Footer shows resolution and connection status. No simulated Android home screen. Use official emulator and ADB, automatic SDK provisioning, actual input forwarding, APK management, shared files, diagnostics, snapshots, portable and installer builds. GitHub Actions must compile and publish artifacts. Hardware testing remains with user.
